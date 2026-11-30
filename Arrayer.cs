@@ -45,6 +45,24 @@ class Arrayer
     //Array.Clear(blackList);         // clear hela arrayen
     Console.WriteLine(blackList[0] + " " + blackList[1] + " " + blackList[2] + " " + blackList[3] + " " + blackList[4]);
 
+    //öka en variabel utan att manuelt assigna olika värden
+    int i = 0;
+    i = i + 1;
+    i += 1;
+    i++;
+
+    //minska värdet med 1
+    i = i - 1;
+    i -= 1;
+    i--;
+
+    //dubbla värdet 
+    i = i * 2;
+    i *= 2;
+
+    //halvera värdet
+    i = i / 2;
+    i /= 2;
 
     //if är lik while loop i syntax
     /*     if (false)
