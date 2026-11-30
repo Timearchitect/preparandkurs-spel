@@ -64,10 +64,13 @@ class Funktioner
 
     decimal subtracktion(int tal1, int tal2)
     {
-      if( 1 > 2){
+      if (1 > 2)
+      {
         Console.WriteLine(123);
         return tal1 - tal2;
-      }else{
+      }
+      else
+      {
         Console.WriteLine(123);
         return -1;
       }
@@ -79,12 +82,12 @@ class Funktioner
       return "tjenare!" + " jag heter Ibrahim";
     }
 
-/*     string text = "";
-    text = greeting();
-    Console.WriteLine(  text ); */
+    /*     string text = "";
+        text = greeting();
+        Console.WriteLine(  text ); */
 
-    Console.WriteLine(  greeting()  );
-    Console.WriteLine( subtracktion(100,2) );
+    Console.WriteLine(greeting());
+    Console.WriteLine(subtracktion(100, 2));
 
     /*     if (true)
         {
@@ -99,5 +102,16 @@ class Funktioner
         }
           Console.WriteLine(isHappy);
           Console.WriteLine(hello); */
+
+    // färger och font style ^-^
+    Console.ForegroundColor = ConsoleColor.Red;
+    Console.BackgroundColor = ConsoleColor.Blue;
+    Console.WriteLine("\u001b[1m hejsan!!");
+    Console.Write("\u001b[0m");
+    Console.WriteLine("\u001b[3m tejnare");
+    Console.ResetColor();
+
+
+
   }
 }
