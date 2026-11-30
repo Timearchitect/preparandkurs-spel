@@ -36,13 +36,13 @@ class Arrayer
     Console.WriteLine(blackList.GetValue(0) + blackList[0]); //GetValue /getIndex
 
 
-    Array.Reverse(blackList);     //reverse
-    Array.Resize(ref blackList, 5); // ändrar längden så att den har mer index än initialized
+    Array.Reverse(blackList);         //reverse
+    Array.Resize(ref blackList, 5);   // ändrar längden så att den har mer index än initialized
     Console.WriteLine(blackList.Length);
     blackList[4] = "hejsan";
-    Array.Fill(blackList, "ALRIK"); // fyll den med "ALRIK"  //
-
-    //Array.Clear(blackList);          // clear hela arrayen
+    Array.Fill(blackList, "ALRIK");   // fyll den med "ALRIK"  //
+    Array.Sort(blackList);            // sortera arrayen
+    //Array.Clear(blackList);         // clear hela arrayen
     Console.WriteLine(blackList[0] + " " + blackList[1] + " " + blackList[2] + " " + blackList[3] + " " + blackList[4]);
 
 
